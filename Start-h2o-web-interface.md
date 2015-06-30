@@ -1,8 +1,8 @@
-- Start the sparkling shell:
+Start the sparkling shell:
 
     bin/sparkling-shell
 
-- Start Flow:
+Start Flow:
 
     import org.apache.spark.h2o._
     val h2oContext = new H2OContext(sc).start()
