@@ -1,0 +1,2 @@
+- [Deep Learning Tutorial](https://github.com/h2oai/h2o-3/blob/master/h2o-docs/src/product/tutorials/dl/dl.md)
+- [Hands On Training with Auto Encoder](http://learn.h2o.ai/content/hands-on_training/anomaly_detection.html)
