@@ -23,5 +23,5 @@ This side discribes the feature extraction on the Keggel data set AXA Driver Tel
 
 
 *Additional features to think about:*
-- number of left turns
+- number of left turns (70 < delta_heading < 110)
 - number of right turns
