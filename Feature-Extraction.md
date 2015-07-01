@@ -20,3 +20,8 @@ This side discribes the feature extraction on the Keggel data set AXA Driver Tel
 4. stops3Sec
 4. stops10Sec
 4. stops120Sec
+
+
+*Additional features to think about:*
+- number of left turns
+- number of right turns
