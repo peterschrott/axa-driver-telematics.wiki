@@ -5,22 +5,33 @@ This side discribes the feature extraction on the Keggel data set AXA Driver Tel
 2. driveId
 3. duration
 4. distance
-4. speedMin 
-4. speedMax 
-4. speedMean
-4. speedMeanDriver
-4. speedSDDriver
-4. accelerationMin
-4. accelerationMax 
-4. accelerationMean
-4. accelerationMeanDriver
-4. accelerationSDDriver
-4. angleMean
-4. stopCounterTotal 
-4. stops3Sec
-4. stops10Sec
-4. stops120Sec
+5. speedMax
+5. speedMedian
+5. speedMean
+5. speedMeanDeviation
+5. speedSd
+5. speedMeanDriver (*1)
+5. speedSdDriver (*1)
+5. accMax
+5. accMedian
+5. accMean
+5. accMeanDeviation
+5. accSd
+5. accMeanDriver (*1)
+5. accSdDriver (*1)
+5. angleMedian
+5. angleMean
+5. turns35
+5. turns70
+5. turns160
+5. turnsBiggerMean
+5. turnsU
+5. stopCounterTotal
+5. stops3Sec
+5. stops10Sec
+5. stops120Sec
 
+(*1) This features are based on all drives of one driver and so equal for each drive a driver. So I am not quite sure, if they are helpful to find outlying drives among a driver.
 
 *Additional features to think about:*
 - number of left turns (70 < delta_heading < 110)
