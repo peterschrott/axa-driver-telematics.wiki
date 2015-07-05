@@ -29,7 +29,8 @@ This side discribes the feature extraction on the Keggel data set AXA Driver Tel
 5. turns160N (*2)
 5. turnsBiggerMean (*2)
 5. turnsU (*2)
-5. stopCounterTotal
+5. stopDriveRatio
+5. stops1Sec
 5. stops3Sec
 5. stops10Sec
 5. stops120Sec
