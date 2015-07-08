@@ -35,6 +35,6 @@ This side discribes the feature extraction on the Keggel data set AXA Driver Tel
 5. stops10Sec
 5. stops120Sec
 
-(*1) This features are based on all drives of one driver and so equal for each drive a driver. So I am not quite sure, if they are helpful to find outlying drives among a driver.
+(*1) These features are based on all drives of one driver and so equal for each drive a driver. So I am not quite sure, if they are helpful to find outlying drives among a driver.
 
-(*2) This are absolute figures. Should we just divide the counts by the total number of turns (everything bigger then 35deg)!?
+(*2) These are absolute figures. Should we just divide the counts by the total number of turns (everything bigger then 35deg)!?
